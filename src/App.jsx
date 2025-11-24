@@ -1,4 +1,4 @@
-import { Routes } from 'react-router-dom'
+import { Routes,Route } from 'react-router-dom'
 import './App.css'
 import Home from './pages/Home'
 import Wishlist from './pages/Wishlist'
@@ -17,8 +17,9 @@ function App() {
       <Route path='/cart' element={<Cart/>} />
       <Route path='/products/:id/view' element={<View/>} />
       <Route path='/*' element={<Pnf/>} />
-      <Footer/>
     </Routes>
+     <Footer/>
+
     </>
   )
 }
